@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+streamlit
+jupyter
+folium
+streamlit-folium
+lxml

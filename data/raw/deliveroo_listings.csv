@@ -1,0 +1,319 @@
+name,cuisine_type,delivery_fee,rating,review_count,arrondissement
+Burger Paris,Burger,0.0,4.2,68,1er
+Nigiri du Nord,Sushi,0.99,4.6,10,1er
+Jade de la République,Chinese,0.0,4.7,26,1er
+Taj,Indian,1.99,4.6,320,1er
+Ristorante Maison,Italian,2.99,4.7,181,1er
+Trattoria & Co,Italian,2.49,4.8,62,1er
+La Paris,French,2.99,4.6,245,1er
+Green Marais,Vegan,2.49,4.6,41,1er
+Spice du Nord,Indian,0.0,4.4,16,1er
+Wok & Co,Chinese,2.99,4.7,138,1er
+Brasserie Maison,French,2.49,4.7,122,1er
+Maki,Sushi,3.49,4.7,287,1er
+Taco Deluxe,Mexican,2.99,4.7,10,1er
+Osteria Original,Italian,1.49,4.7,34,1er
+Pizzeria Express,Italian,3.99,4.7,88,1er
+Trattoria,Italian,1.49,4.5,1730,1er
+Ramen,Japanese,3.99,4.6,226,1er
+Slice Gourmet,Pizza,2.49,4.4,30,1er
+Stack de la République,Burger,1.49,4.3,697,1er
+Ramen,Japanese,0.99,4.9,97,1er
+Delhi Marais,Indian,1.49,4.3,58,1er
+Brasserie Deluxe,French,1.49,4.7,432,1er
+Sushi Gourmet,Japanese,2.99,4.5,188,1er
+Stack & Co,Burger,0.99,4.7,38,1er
+La Pizza,Pizza,2.99,4.7,36,1er
+El,Mexican,2.49,4.3,147,1er
+La Maison,Italian,3.99,4.7,258,1er
+Pizza Deluxe,Pizza,1.99,4.6,515,1er
+Taj Maison,Indian,2.49,4.8,77,1er
+Le,French,1.49,4.8,14,1er
+Mumbai,Indian,2.49,4.8,118,1er
+Il & Co,Italian,2.99,4.6,22,1er
+Bistrot,French,2.99,4.6,129,1er
+Sushi Paris,Sushi,2.49,4.6,2000,1er
+Maki,Sushi,1.99,4.6,109,1er
+Burrito Marais,Mexican,2.49,4.1,10,1er
+Ramen,Japanese,2.99,4.4,174,1er
+Brasserie Deluxe,French,2.49,4.5,41,1er
+Golden Original,Chinese,1.99,4.6,19,2ème
+Nigiri de la République,Sushi,0.0,4.3,16,2ème
+La Pizza Gourmet,Pizza,1.99,4.9,70,2ème
+Ramen,Japanese,1.99,4.6,199,2ème
+Golden,Chinese,3.99,4.9,50,2ème
+Tokyo,Japanese,2.49,4.7,249,2ème
+Burger & Co,Burger,0.99,4.7,174,2ème
+Au de la République,French,2.49,4.6,103,2ème
+Chez,French,2.49,4.7,55,2ème
+Maki de la République,Sushi,3.49,4.5,92,2ème
+Cantina Deluxe,Mexican,1.99,4.7,10,2ème
+Fatoush,Lebanese,2.99,4.4,232,2ème
+The Patty du Nord,Burger,1.49,4.8,62,2ème
+Ristorante Gourmet,Italian,0.0,4.6,45,2ème
+Trattoria du Nord,Italian,2.49,4.7,359,2ème
+Sushi,Japanese,1.99,4.7,69,2ème
+Pad Deluxe,Thai,0.0,4.7,39,2ème
+Fatoush Marais,Lebanese,1.99,4.6,33,2ème
+Cedar & Co,Lebanese,0.99,4.6,97,2ème
+Tokyo Gourmet,Japanese,1.99,4.7,35,2ème
+Maki,Sushi,1.99,4.6,78,2ème
+Peking Deluxe,Chinese,1.49,4.8,43,2ème
+Spice de la République,Thai,2.49,4.6,10,2ème
+Delhi de la République,Indian,2.99,4.8,162,2ème
+Smash,Burger,0.0,4.1,82,2ème
+Nori Maison,Japanese,2.99,4.4,10,2ème
+Stack,Burger,3.49,4.6,95,2ème
+Wok Deluxe,Chinese,3.49,4.5,17,2ème
+Mezze Deluxe,Lebanese,1.49,4.7,234,3ème
+Delhi du Nord,Indian,0.99,4.6,139,3ème
+Smash Maison,Burger,2.49,4.4,63,3ème
+La Marais,Italian,0.99,4.7,79,3ème
+Beirut,Lebanese,0.0,4.5,10,3ème
+Thai de la République,Thai,3.49,4.5,78,3ème
+Jade,Chinese,1.49,4.7,180,3ème
+Spice & Co,Thai,2.49,4.8,179,3ème
+El Deluxe,Mexican,1.99,4.8,99,3ème
+Curry & Co,Indian,0.99,4.7,41,3ème
+Curry Maison,Indian,2.99,4.5,268,3ème
+Plant Maison,Vegan,2.49,4.6,25,3ème
+Pizza,Pizza,1.49,4.4,18,3ème
+Ristorante Marais,Italian,0.0,4.6,41,3ème
+Au Maison,French,0.0,4.7,46,3ème
+Golden,Chinese,2.99,4.6,81,3ème
+Fatoush Marais,Lebanese,1.99,4.7,12,3ème
+Fatoush Deluxe,Lebanese,1.99,4.8,27,3ème
+Ramen Original,Japanese,1.99,4.7,83,3ème
+Trattoria,Italian,0.0,4.6,55,3ème
+Au Express,French,1.99,4.5,10,3ème
+The Patty,Burger,0.0,4.5,100,3ème
+Spice Maison,Indian,2.99,4.4,50,3ème
+Pizza,Pizza,1.49,4.5,311,3ème
+La Pizza,Pizza,1.49,4.5,10,3ème
+Bloom & Co,Vegan,1.49,4.8,91,3ème
+Smash de la République,Burger,3.49,4.7,15,3ème
+Pad,Thai,3.49,4.7,402,3ème
+Jade Maison,Chinese,2.49,4.5,98,3ème
+Forno Paris,Pizza,0.0,4.7,243,3ème
+Mezze Gourmet,Lebanese,2.49,4.8,255,3ème
+Al- Paris,Lebanese,3.99,4.7,229,4ème
+Thai Gourmet,Thai,1.49,4.7,26,4ème
+Il du Nord,Italian,2.49,4.5,191,4ème
+Sushi du Nord,Japanese,0.0,4.6,10,4ème
+Pizzeria Marais,Italian,0.0,4.5,10,4ème
+Green,Vegan,1.49,4.5,1974,4ème
+Curry,Indian,0.99,4.8,202,4ème
+Burger,Burger,1.49,4.9,10,4ème
+Forno,Pizza,2.99,4.8,114,4ème
+Maki de la République,Sushi,1.49,4.5,276,4ème
+Au Original,French,0.0,4.8,37,4ème
+Mumbai de la République,Indian,0.99,4.7,67,4ème
+La Pizza Maison,Pizza,2.49,4.6,121,4ème
+Mumbai Deluxe,Indian,0.0,4.7,133,4ème
+Bistrot Maison,French,1.99,4.8,33,4ème
+The Leaf,Vegan,1.49,4.8,115,4ème
+Nigiri Deluxe,Sushi,1.49,4.5,86,4ème
+Pad Original,Thai,2.99,4.7,92,4ème
+Mezze Original,Lebanese,1.99,4.8,174,4ème
+Green du Nord,Vegan,3.49,4.5,122,4ème
+Cedar Marais,Lebanese,1.49,4.8,166,4ème
+Le Paris,French,2.49,4.9,112,4ème
+Golden Maison,Thai,2.49,4.8,34,4ème
+Spice & Co,Indian,3.49,4.9,32,4ème
+Smash Paris,Burger,1.99,4.6,14,4ème
+Dragon,Chinese,0.0,4.3,86,4ème
+Beirut du Nord,Lebanese,3.49,4.7,69,5ème
+Pizza Paris,Pizza,2.99,4.7,101,5ème
+Izakaya Marais,Japanese,0.0,4.8,417,5ème
+Taco du Nord,Mexican,1.99,4.9,124,5ème
+Golden,Chinese,3.99,4.6,95,5ème
+Al- du Nord,Lebanese,1.99,4.8,52,5ème
+Nori de la République,Japanese,1.49,4.8,233,5ème
+Mumbai & Co,Indian,0.0,4.7,86,5ème
+Grill du Nord,Burger,2.99,4.8,204,5ème
+Les Original,French,1.49,4.8,23,5ème
+Roots du Nord,Vegan,0.99,4.5,629,5ème
+Brasserie Marais,French,1.49,4.7,495,5ème
+Roll Gourmet,Sushi,0.99,4.5,57,5ème
+Slice Deluxe,Pizza,2.99,4.7,43,5ème
+La,Italian,0.0,4.5,330,5ème
+Thai,Thai,1.99,4.7,48,5ème
+Green Paris,Vegan,1.49,4.8,204,5ème
+Al-,Lebanese,2.99,4.7,129,5ème
+Golden,Chinese,2.49,4.6,472,5ème
+Beirut du Nord,Lebanese,0.0,4.7,33,5ème
+Cedar du Nord,Lebanese,0.99,4.6,113,5ème
+Taco Original,Mexican,2.49,4.5,17,5ème
+Ramen Deluxe,Japanese,1.49,4.7,186,5ème
+Napoli Express,Pizza,0.99,4.6,146,5ème
+La du Nord,Italian,1.99,4.6,46,5ème
+Sushi Original,Sushi,2.49,4.7,10,5ème
+Kaito Marais,Sushi,2.49,4.8,72,5ème
+Brasserie,French,0.0,4.5,196,5ème
+Mezze,Lebanese,3.99,4.8,659,5ème
+Green Marais,Vegan,0.0,4.7,20,5ème
+Osteria de la République,Italian,2.99,4.7,86,5ème
+Spice Original,Thai,1.99,4.6,113,5ème
+Roots du Nord,Vegan,2.49,4.8,84,5ème
+Les Deluxe,French,1.99,4.6,246,5ème
+Trattoria de la République,Italian,0.0,4.7,94,6ème
+Grill Paris,Burger,2.49,4.7,45,6ème
+La Express,French,0.0,4.6,34,6ème
+Les,French,2.99,4.7,317,6ème
+Yuki Express,Japanese,1.49,4.6,281,6ème
+Slice,Pizza,0.0,4.3,41,6ème
+Mumbai,Indian,1.99,4.8,47,6ème
+Ristorante Original,Italian,3.99,4.8,94,6ème
+Cedar du Nord,Lebanese,0.99,4.7,116,6ème
+Plant du Nord,Vegan,1.49,4.7,20,6ème
+Dragon & Co,Chinese,1.99,4.8,994,6ème
+Au Maison,French,0.99,4.6,529,6ème
+Pizza,Pizza,0.0,4.7,39,6ème
+Le Paris,French,2.99,4.7,227,6ème
+Trattoria & Co,Italian,3.99,4.6,132,6ème
+Roll Maison,Sushi,0.0,4.8,85,6ème
+Les Maison,French,0.99,4.6,545,6ème
+Napoli Paris,Pizza,2.99,4.6,390,6ème
+Mumbai Marais,Indian,0.0,4.5,82,6ème
+Cedar Marais,Lebanese,0.99,4.7,25,6ème
+Golden Marais,Thai,3.99,4.6,270,6ème
+Au,French,0.0,4.9,2000,6ème
+Bistrot Deluxe,French,2.49,4.6,193,7ème
+Trattoria & Co,Italian,3.99,4.7,128,7ème
+Cedar & Co,Lebanese,2.99,4.7,67,7ème
+Chez Paris,French,2.99,4.6,178,7ème
+Mezze Marais,Lebanese,0.0,4.8,24,7ème
+Roll,Sushi,1.49,4.7,580,7ème
+Chez & Co,French,2.49,4.6,39,7ème
+Mezze Gourmet,Lebanese,0.0,4.8,347,7ème
+Stack du Nord,Burger,1.99,4.8,473,7ème
+Plant du Nord,Vegan,0.0,4.7,144,7ème
+Le Deluxe,French,1.49,4.5,27,7ème
+Cedar,Lebanese,2.99,4.8,144,7ème
+Plant Original,Vegan,2.49,4.8,102,7ème
+Nigiri,Sushi,3.99,4.5,29,7ème
+Beirut Paris,Lebanese,2.49,4.7,104,7ème
+Slice & Co,Pizza,2.49,4.7,145,7ème
+Mumbai Marais,Indian,1.49,4.8,38,7ème
+Green Maison,Vegan,2.49,4.4,33,7ème
+Smash Maison,Burger,1.49,4.8,310,8ème
+Pad de la République,Thai,2.49,4.9,141,8ème
+Il Marais,Italian,2.49,4.7,27,8ème
+Jade Gourmet,Chinese,1.49,4.7,30,8ème
+Plant de la République,Vegan,1.99,4.6,98,8ème
+La,Italian,2.99,4.3,144,8ème
+Chez,French,0.0,4.7,24,8ème
+Le & Co,French,1.99,4.8,165,8ème
+Mumbai Paris,Indian,3.99,4.3,56,8ème
+Mumbai Express,Indian,3.49,4.7,79,8ème
+Thai de la République,Thai,0.0,4.6,21,8ème
+Il Marais,Italian,2.99,4.6,89,8ème
+Burger,Burger,0.99,4.5,10,8ème
+Golden de la République,Thai,0.99,4.7,71,8ème
+La Pizza Express,Pizza,1.49,4.6,10,8ème
+Kaito du Nord,Sushi,2.49,4.8,184,8ème
+Au Gourmet,French,1.49,4.6,60,8ème
+Cedar,Lebanese,1.99,4.7,14,8ème
+Stack Maison,Burger,3.49,4.9,276,8ème
+Grill Express,Burger,2.99,4.6,258,8ème
+Beirut Marais,Lebanese,1.49,4.8,10,8ème
+Al-,Lebanese,0.0,4.5,27,8ème
+Nigiri Paris,Sushi,1.99,4.4,74,8ème
+Brasserie Gourmet,French,1.99,4.8,31,8ème
+Les de la République,French,1.99,4.6,313,8ème
+Golden de la République,Chinese,1.99,4.8,489,8ème
+Spice Maison,Thai,1.99,4.5,586,8ème
+Tokyo Deluxe,Japanese,0.0,4.8,119,8ème
+Chez Paris,French,2.99,4.8,28,8ème
+Brasserie Marais,French,2.49,4.4,35,8ème
+The Leaf Maison,Vegan,1.99,4.6,36,8ème
+Trattoria,Italian,2.49,4.7,44,8ème
+Izakaya & Co,Japanese,2.49,4.7,274,8ème
+Pizzeria de la République,Italian,0.99,4.7,175,8ème
+Yuki de la République,Japanese,2.49,4.8,10,8ème
+Sushi Express,Sushi,3.99,4.6,70,9ème
+Izakaya,Japanese,1.99,4.5,16,9ème
+Trattoria Gourmet,Italian,0.0,4.8,35,9ème
+Osteria,Italian,0.99,4.8,23,9ème
+The Leaf,Vegan,1.99,4.8,517,9ème
+Taj Gourmet,Indian,1.49,4.8,45,9ème
+The Patty,Burger,1.99,4.3,866,9ème
+Cantina & Co,Mexican,0.0,4.4,73,9ème
+La Taqueria du Nord,Mexican,0.99,4.4,204,9ème
+La Taqueria,Mexican,0.0,4.8,553,9ème
+The Leaf Deluxe,Vegan,1.99,4.7,179,9ème
+Sushi de la République,Japanese,0.99,4.6,863,9ème
+Golden,Chinese,0.0,4.9,21,9ème
+Slice,Pizza,3.49,4.5,51,9ème
+La Taqueria Express,Mexican,1.49,4.6,145,9ème
+Jade,Chinese,1.49,4.6,660,9ème
+Dragon Deluxe,Chinese,2.49,4.5,24,9ème
+Beirut,Lebanese,0.99,4.7,31,9ème
+La du Nord,Italian,0.99,4.7,29,9ème
+Bangkok,Thai,0.0,4.6,10,9ème
+Roll Gourmet,Sushi,3.49,4.7,99,9ème
+Plant,Vegan,3.99,4.7,233,9ème
+Les,French,1.99,4.8,1632,9ème
+Osteria du Nord,Italian,0.99,4.6,114,9ème
+Trattoria,Italian,1.49,4.8,108,9ème
+Jade Deluxe,Chinese,3.49,4.8,151,9ème
+Burrito Express,Mexican,0.0,4.4,26,9ème
+Sushi,Japanese,2.49,4.7,41,9ème
+Pad Gourmet,Thai,0.0,4.4,35,9ème
+Taco Deluxe,Mexican,2.49,4.5,259,9ème
+Wok Gourmet,Chinese,2.49,4.8,89,9ème
+Thai Marais,Thai,1.49,4.8,271,9ème
+Delhi de la République,Indian,2.99,4.4,171,9ème
+Golden Express,Thai,0.99,4.5,60,9ème
+Burger Marais,Burger,0.99,4.6,224,9ème
+Golden Deluxe,Thai,1.49,4.5,81,9ème
+Fatoush,Lebanese,2.99,4.5,502,9ème
+Plant Deluxe,Vegan,1.49,4.6,180,9ème
+Mumbai Maison,Indian,2.49,4.8,184,9ème
+Dragon Deluxe,Chinese,2.49,4.7,10,9ème
+Pizzeria du Nord,Italian,1.99,4.7,296,9ème
+Golden Paris,Chinese,2.99,4.8,80,10ème
+Ristorante Deluxe,Italian,2.49,4.8,261,10ème
+Sushi Maison,Japanese,0.0,4.5,817,10ème
+Pizzeria,Italian,0.99,4.7,317,10ème
+Smash Gourmet,Burger,0.0,4.4,701,10ème
+Slice Marais,Pizza,1.49,4.7,37,10ème
+Fatoush & Co,Lebanese,2.99,4.8,119,10ème
+Delhi,Indian,1.49,4.6,10,10ème
+Taj,Indian,0.99,4.5,467,10ème
+Stack Maison,Burger,0.0,4.6,28,10ème
+Burrito,Mexican,1.99,4.7,1406,10ème
+Slice Gourmet,Pizza,0.0,4.8,18,10ème
+Roll,Sushi,1.49,4.7,154,10ème
+Delhi Maison,Indian,0.0,4.5,15,10ème
+Osteria du Nord,Italian,1.49,4.7,141,10ème
+Curry,Indian,0.99,4.6,36,10ème
+Grill,Burger,3.99,4.7,55,10ème
+Cedar & Co,Lebanese,1.99,4.8,13,10ème
+Chez Express,French,2.49,4.3,107,10ème
+La Maison,Italian,0.99,4.6,30,10ème
+El Express,Mexican,0.0,4.8,166,10ème
+Izakaya du Nord,Japanese,0.0,4.8,489,10ème
+Peking,Chinese,1.99,4.7,96,10ème
+Nori & Co,Japanese,1.49,4.6,70,10ème
+Delhi Original,Indian,0.99,4.6,251,10ème
+Al- Original,Lebanese,0.99,4.8,757,10ème
+Bangkok Maison,Thai,2.49,4.8,10,10ème
+Grill,Burger,1.99,4.3,12,10ème
+Tokyo de la République,Japanese,2.99,4.6,28,10ème
+Au Marais,French,0.0,4.4,480,10ème
+Stack Maison,Burger,0.99,4.7,871,10ème
+Mumbai Gourmet,Indian,3.49,4.7,88,10ème
+Green,Vegan,0.0,4.6,10,10ème
+La Taqueria,Mexican,2.49,4.5,60,10ème
+Golden du Nord,Chinese,1.49,4.6,112,10ème
+Jade de la République,Chinese,0.99,4.4,164,10ème
+Taj Paris,Indian,0.99,4.7,96,10ème
+Ramen Original,Japanese,1.99,4.8,119,10ème
+Taco,Mexican,0.0,4.4,943,10ème
+Taj Original,Indian,0.0,4.6,123,10ème
+Spice,Thai,2.49,4.7,56,10ème
+Pizzeria du Nord,Italian,1.49,4.7,88,10ème
+Slice Original,Pizza,0.0,4.9,409,10ème
+Slice du Nord,Pizza,1.49,4.3,377,10ème
+La Taqueria,Mexican,0.0,4.5,100,10ème
