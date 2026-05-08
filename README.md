@@ -1,4 +1,9 @@
 # Paris Food Delivery Competitive Intelligence Tracker
+## Live demo
+
+https://paris-food-delivery-competitive-intelligence-tracker.streamlit.app
+
+See `docs/deployment.md` for deployment instructions.
 
 ## The problem I noticed
 
@@ -13,6 +18,16 @@ DoorDash acquired Deliveroo in May 2025 for approximately $3.86 billion. That's 
 **SQL layer (`sql/`)**: Ten queries covering everything from basic density ranking to a composite priority score. The queries are written to be dropped directly into Looker or Salesforce without modification. Query 10 implements a weighted priority score with configurable weights — the Streamlit app exposes those weights interactively.
 
 **Streamlit dashboard (`app/streamlit_app.py`)**: Four pages — overview metrics, cuisine deep dive, gap finder with a folium choropleth map, and a sales priority simulator where you can adjust the weight of density vs. fee vs. diversity and instantly see which arrondissements rank highest. Built on Uber's brand colours (dark background, #06C167 green).
+
+<img width="1719" height="900" alt="Screenshot 2026-05-09 at 12 29 38 AM" src="https://github.com/user-attachments/assets/b59ba6ce-4f0c-473d-8a6e-1e04ae74ddb5" />
+
+<img width="1708" height="890" alt="Screenshot 2026-05-09 at 12 31 23 AM" src="https://github.com/user-attachments/assets/827b34f9-2ad6-409b-93a8-f474c2255146" />
+
+<img width="1702" height="916" alt="Screenshot 2026-05-09 at 12 29 47 AM" src="https://github.com/user-attachments/assets/f1a182eb-afec-4bca-8050-06eceef44773" />
+
+<img width="1696" height="872" alt="Screenshot 2026-05-09 at 12 31 32 AM" src="https://github.com/user-attachments/assets/0e08869b-0d41-4b7f-a1a8-242be02b5149" />
+
+<img width="1695" height="921" alt="Screenshot 2026-05-09 at 12 31 42 AM" src="https://github.com/user-attachments/assets/fad098d4-2699-4f3e-822c-53312ab3f85b" />
 
 ## Key findings
 
@@ -41,12 +56,6 @@ cd notebooks && jupyter notebook competitive_analysis.ipynb
 # run the dashboard
 streamlit run app/streamlit_app.py
 ```
-
-## Live demo
-
-[Streamlit Cloud link — placeholder until deployed]
-
-See `docs/deployment.md` for deployment instructions.
 
 ## Stack
 
