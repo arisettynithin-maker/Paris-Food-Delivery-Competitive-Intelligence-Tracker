@@ -300,7 +300,7 @@ elif page == "Gap Finder":
     display_pivot = gap_pivot.copy()
     display_pivot = display_pivot.replace(-1, "—")
 
-    styled = display_pivot.style.applymap(
+    styled = display_pivot.style.map(
         lambda v: "background-color: #06C167; color: black; font-weight: bold" if v == 0
         else ("background-color: #27AE60; color: white" if v == 1
               else ("background-color: #1E8449; color: white" if v == 2 else ""))
@@ -503,7 +503,7 @@ elif page == "Sales Priority Simulator":
                 return ""
 
             st.dataframe(
-                result_df.style.applymap(colour_score, subset=["Priority (1–10)"]),
+                result_df.style.map(colour_score, subset=["Priority (1–10)"]),
                 use_container_width=True,
                 height=420,
             )
